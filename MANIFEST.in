@@ -1,0 +1,4 @@
+include CONTRIBUTING.md
+include scripts/check.py
+include docs/SCHOOLS.md
+include docs/images/*.png
